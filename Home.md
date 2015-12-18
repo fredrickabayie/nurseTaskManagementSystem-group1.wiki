@@ -1,8 +1,8 @@
-#NURSE TASK MANAGEMENT SYSTEM
+# NURSE TASK MANAGEMENT SYSTEM
 >This is a task management system for nurses in hospitals and clinics in Ghana. This software is designed to help nurses go by their daily activities with ease and be able to keep track of tasks assigned to them.
 
 
-##FUNCTIONAL REQUIREMENTS
+## FUNCTIONAL REQUIREMENTS
 
 ### 1. UPDATE TASK
 >This requirement is to allow the nurses to update a particular task. The title, description, status, start date and end date of a particular task can be updated by a nurse. There is a constraint on the updating of a task. A task can be updated only by the user/nurse that created it.
