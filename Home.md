@@ -1,15 +1,15 @@
-#Nurse Task Management System
+#NURSE TASK MANAGEMENT SYSTEM
+>This is a task management system for nurses in hospitals and clinics in Ghana. This software is designed to help >nurses go by their daily activities with ease and be able to keep track of tasks assigned to them.
 
->This is a task management system for nurses in hospitals and clinics in Ghana. This software is designed to help >-nurses go by their daily activities with ease and be able to keep track of tasks assigned to them.
+##FUNCTIONAL REQUIREMENTS
 
-```
-LOGIN
-```
+###UPDATE TASK
+>This requirement is to allow the nurses to update a particular task. The title, description, status, start date >and end date of a particular task can be updated by a nurse. There is a constraint on the updating of a task. A >task can be updated only by the user/nurse that created it.
 
-```
-UPDATE TASK
-```
+###ARCHIVE TASK
+>This requirement is to allow the nurses to archive a particular task. The archiving of a task does not mean the >nurse cannot access that particular task. But rather its is labelled as archived in the database. The nurse will >however see archived tasks when the archived tasks button is clicked then a list of all tasks achieved will be >displayed.
 
-```
-ARCHIVE TASK
-```
+##NON-FUNCTIONAL REQUIREMENTS
+
+###LOGIN
+>This is a non-functional requirement for the nurse task management system. This enables security in the system. >Also a constraint for user of the system. Only users with login details will be allowed access to the >system to protect user personal data.
