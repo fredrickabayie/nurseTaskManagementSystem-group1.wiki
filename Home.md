@@ -4,15 +4,16 @@
 
 ##FUNCTIONAL REQUIREMENTS
 
-###1. UPDATE TASK
+### 1. UPDATE TASK
 >This requirement is to allow the nurses to update a particular task. The title, description, status, start date and end date of a particular task can be updated by a nurse. There is a constraint on the updating of a task. A task can be updated only by the user/nurse that created it.
 
-###2. ARCHIVE TASK
+### 2. ARCHIVE TASK
 >This requirement is to allow the nurses to archive a particular task. The archiving of a task does not mean the nurse cannot access that particular task. But rather its is labelled as archived in the database. The nurse will however see archived tasks when the archived tasks button is clicked then a list of all tasks achieved will be displayed.
 
-##* NON-FUNCTIONAL REQUIREMENTS
 
-###1. LOGIN
+## NON-FUNCTIONAL REQUIREMENTS
+
+### 1. LOGIN
 >This is a non-functional requirement for the nurse task management system. This enables security in the system. Also a constraint for user of the system. Only users with login details will be allowed access to the >system to protect user personal data.
 
 [Download Project](http://cs.ashesi.edu.gh/~csashesi/class2016/fredrick-abayie/softwareegineering/)
