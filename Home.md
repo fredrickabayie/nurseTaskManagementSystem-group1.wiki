@@ -13,10 +13,16 @@ SEQUENCE DIAGRAM
 ### 2. ARCHIVE TASK
 >This requirement is to allow the nurses to archive a particular task. The archiving of a task does not mean the nurse cannot access that particular task. But rather its is labelled as archived in the database. The nurse will however see archived tasks when the archived tasks button is clicked then a list of all tasks achieved will be displayed.
 
+SEQUENCE DIAGRAM
+![Archive Task Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/fredrick-abayie/softwareegineering/projectimg/Archive%20task%20sequence_Archive%20Task.png)
+
 
 ## NON-FUNCTIONAL REQUIREMENTS
 
 ### 1. LOGIN
 >This is a non-functional requirement for the nurse task management system. This enables security in the system. Also a constraint for user of the system. Only users with login details will be allowed access to the >system to protect user personal data.
+
+SEQUENCE DIAGRAM
+![Login Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/fredrick-abayie/softwareegineering/projectimg/Login%20sequence_Login.png)
 
 [Download Project](http://cs.ashesi.edu.gh/~csashesi/class2016/fredrick-abayie/softwareegineering/)
