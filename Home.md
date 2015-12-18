@@ -51,13 +51,13 @@ SEQUENCE DIAGRAM
 >This requirement is to allow the users search for a task of the nurses from the system.The users will enter the detail such as the nurse id into the search nurse text field and click search.Upon that click it should display the searched text or display unsuccessful search if the search is invalid.
 
 SEQUENCE DIAGRAM
-![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETE%20NURSE.jpg)
+![Search Task Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/Search%20Task%20Sequence%20Diagram.jpg)
 
 ###10.  Task Detail
 >This requirement is to allow the users preview a task of the nurses from the system.The users will enter the detail such as the task id into the detail  text field and click Task Detail.Upon that click it should display the task details such as as task title, user first name, users surname, users picture, start
 date and end date of task, or display failed to load preview if the information is invalid.
 
-![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETE%20NURSE.jpg)
+![Task Detail Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/Task%20Detail%20Sequence%20Diagram.jpg)
 
 
 ## NON-FUNCTIONAL REQUIREMENTS
