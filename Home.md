@@ -22,12 +22,21 @@ SEQUENCE DIAGRAM
 SEQUENCE DIAGRAM
 ![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/viewtask.png)
 
-### 5. ADD NURSE
->This requirement is to allow the supervisors to add new nurses to the system.The supervisor enters the nurses details into a form and submits the nurse's details.
+### 5. ADD TASK
+>This requirement is to allow the supervisors to add new Task to the system.The supervisor enters the task details into a form and submits the task details.
 
 SEQUENCE DIAGRAM
-![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/addnurse.png)
+![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/ADDTASK.jpg)
 
+###6. Delete TASK
+>This requirement is to allow the supervisors to delete a task from the system.The supervisor enters the task id into the delete task text field.
+SEQUENCE DIAGRAM
+![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETETASK.jpg)
+
+###7. Delete NURSE
+>This requirement is to allow the supervisors to delete a nurse from the system.The supervisor enters the nurse id into the delete nurse text field and click delete.
+SEQUENCE DIAGRAM
+![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETE%20NURSE.jpg)
 
 ## NON-FUNCTIONAL REQUIREMENTS
 
