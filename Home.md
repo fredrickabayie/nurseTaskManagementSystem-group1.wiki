@@ -37,13 +37,28 @@ SEQUENCE DIAGRAM
 
 ###7. Delete TASK
 >This requirement is to allow the supervisors to delete a task from the system.The supervisor enters the task id into the delete task text field.
+
 SEQUENCE DIAGRAM
 ![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETETASK.jpg)
 
 ###8. Delete NURSE
 >This requirement is to allow the supervisors to delete a nurse from the system.The supervisor enters the nurse id into the delete nurse text field and click delete.
+
 SEQUENCE DIAGRAM
 ![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETE%20NURSE.jpg)
+
+###9. Search Task
+>This requirement is to allow the users search for a task of the nurses from the system.The users will enter the detail such as the nurse id into the search nurse text field and click search.Upon that click it should display the searched text or display unsuccessful search if the search is invalid.
+
+SEQUENCE DIAGRAM
+![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETE%20NURSE.jpg)
+
+###10.  Task Detail
+>This requirement is to allow the users preview a task of the nurses from the system.The users will enter the detail such as the task id into the detail  text field and click Task Detail.Upon that click it should display the task details such as as task title, user first name, users surname, users picture, start
+date and end date of task, or display failed to load preview if the information is invalid.
+
+![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/julateh-mulbah/pictures/DELETE%20NURSE.jpg)
+
 
 ## NON-FUNCTIONAL REQUIREMENTS
 
