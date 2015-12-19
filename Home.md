@@ -63,7 +63,7 @@ date and end date of task, or display failed to load preview if the information 
 >This requirement is to allow the users search for a created task by the nurses from the system.The users will enter the detail such as the task name or nurse id into the search created text field and click search.Upon that click it should display the searched text or display unsuccessful search if the search is invalid.
 
 SEQUENCE DIAGRAM
-![Search Task Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/Search%20Task%20Sequence%20Diagram.jpg)
+![Search Task Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/SearchCreatedTask%20Sequence%20Diagram.jpg)
 
 
 ## NON-FUNCTIONAL REQUIREMENTS
