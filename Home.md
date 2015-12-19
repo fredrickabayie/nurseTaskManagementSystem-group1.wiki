@@ -17,10 +17,17 @@ SEQUENCE DIAGRAM
 ![Archive Task Sequence Diagram](http://cs.ashesi.edu.gh/~csashesi/class2016/fredrick-abayie/softwareegineering/projectimg/Archive%20task%20sequence_Archive%20Task.png)
 
 ### 3. VIEW TASKS
->This requirement is to allow the nurses to view a list of all their tasks.The nurse has access to this view when he or shee logs in.
+>This requirement is to allow the nurses to view a list of all their tasks.The nurse has access to this view when he or she logs in.
 
 SEQUENCE DIAGRAM
 ![View Tasks Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/viewtask.png)
+
+### 4. VIEW NURSES
+>This requirement is to allow the supervisors to view the details of all the nurses on the system. 
+
+
+SEQUENCE DIAGRAM
+![Add Nurse Sequence Diagram](http://cs.ashesi.edu.gh/class2016/david-tandoh/se/viewnurses.png)
 
 ### 5. ADD NURSE
 >This requirement is to allow the supervisors to add new nurses to the system.The supervisor enters the nurses details into a form and submits the nurse's details.
